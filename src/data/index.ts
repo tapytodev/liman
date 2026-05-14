@@ -1,0 +1,10 @@
+export { navData } from "./nav.data";
+export { heroData } from "./hero.data";
+export { servicesData } from "./services.data";
+export { approachData } from "./approach.data";
+export { expertData } from "./expert.data";
+export { faqData } from "./faq.data";
+export { aboutData } from "./about.data";
+export { contactData } from "./contact.data";
+export { footerData } from "./footer.data";
+export { siteData, whatsappHref } from "./site.data";

@@ -1,0 +1,312 @@
+{
+  "site": {
+    "brand": "Liman Psikoloji",
+    "tagline": "Konuşmak iyileştirir.",
+    "phone": "0555 111 00 11",
+    "phoneIntl": "905551110011",
+    "email": "merhaba@limanpsikoloji.com",
+    "address": "Bağdat Caddesi No:88, Caddebostan / İstanbul",
+    "instagram": "@limanpsikoloji",
+    "instagramUrl": "https://instagram.com/limanpsikoloji",
+    "whatsappMessage": "Merhaba, ilk görüşme için randevu almak istiyorum.",
+    "hours": [
+      {
+        "day": "Hafta içi",
+        "time": "09:00 – 20:00"
+      },
+      {
+        "day": "Cumartesi",
+        "time": "10:00 – 17:00"
+      },
+      {
+        "day": "Pazar",
+        "time": "Kapalı"
+      }
+    ]
+  },
+  "nav": {
+    "logo": "Liman Psikoloji",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ],
+    "cta": "Randevu Al"
+  },
+  "hero": {
+    "eyebrow": "Caddebostan · İstanbul",
+    "title": "Konuşmak",
+    "titleAccent": "iyileştirir.",
+    "subtitle": "Liman Psikoloji, kendinizi dinlenmiş ve anlaşılmış hissedebileceğiniz sıcak bir alandır. Sizi yargılamadan, acele etmeden dinliyoruz.",
+    "primaryCta": "WhatsApp ile randevu",
+    "secondaryCta": "Yaklaşımımızı tanıyın",
+    "image": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&q=80",
+    "imageAlt": "Doğal ışıkla aydınlanan sakin bir iç mekan",
+    "badges": [
+      "Yüz yüze & online",
+      "Gizlilik esastır",
+      "Etik İlkeler"
+    ]
+  },
+  "services": {
+    "eyebrow": "Çalışma alanları",
+    "title": "Birlikte üzerinde çalışabileceğimiz konular",
+    "description": "Her hikâye benzersizdir. Aşağıdaki başlıklar, sizinle nasıl bir yolculuk yapabileceğimize dair yalnızca bir başlangıç noktasıdır.",
+    "items": [
+      {
+        "title": "Bireysel terapi",
+        "description": "Yetişkinler için, kendinizle daha derin bir bağ kurmaya alan açan birebir seanslar.",
+        "tag": "Yetişkin"
+      },
+      {
+        "title": "Çift & ilişki terapisi",
+        "description": "İletişimi yeniden kurmak, bağı tazelemek ve birbirinizi gerçekten duymak için.",
+        "tag": "İkili"
+      },
+      {
+        "title": "Aile terapisi",
+        "description": "Ailenin tüm üyeleri için ortak bir dil ve daha yumuşak bir birliktelik.",
+        "tag": "Aile"
+      },
+      {
+        "title": "Ergen danışmanlığı",
+        "description": "11–18 yaş arası gençler için güvenli, yargısız bir konuşma alanı.",
+        "tag": "Ergen"
+      },
+      {
+        "title": "Kaygı, depresyon, travma",
+        "description": "Sürekli endişe, tükenmişlik ve geçmişin yükünü hafifletmeye odaklı çalışma.",
+        "tag": "Odak"
+      },
+      {
+        "title": "Yas & kayıp danışmanlığı",
+        "description": "Bir sevdiğinizi kaybetmenin ardından, kendinize zaman tanıyabileceğiniz alan.",
+        "tag": "Destek"
+      },
+      {
+        "title": "Online seanslar",
+        "description": "Şehir dışında ya da yurtdışında olduğunuzda dahi terapinin sürmesi için.",
+        "tag": "Online"
+      }
+    ]
+  },
+  "approach": {
+    "eyebrow": "Yaklaşımımız",
+    "title": "Aceleye getirmiyoruz. Sizi dinliyoruz.",
+    "paragraphs": [
+      "Her insanın hikâyesi kendine özgüdür ve bir tek doğru yöntem yoktur. Seanslarımızı sizin ihtiyacınıza, hızınıza ve sınırlarınıza göre birlikte şekillendiriyoruz.",
+      "Bilişsel-davranışçı yaklaşımdan şema terapisine, varoluşçu ve psikodinamik perspektiflere uzanan bütüncül bir bakışla çalışıyoruz. Amacımız tanı koymak değil; sizi siz yapan şeyleri birlikte anlamak."
+    ],
+    "pillars": [
+      {
+        "title": "Sıcak ve güvenli",
+        "description": "Yargılamayan, eleştirmeyen bir alan. Burada nasılsanız öylesiniz."
+      },
+      {
+        "title": "Gizlilik esastır",
+        "description": "Konuştuklarımız aramızda kalır. Etik ilkeler her zaman önceliklidir."
+      },
+      {
+        "title": "Bütüncül perspektif",
+        "description": "Tek bir ekolün dar çerçevesi yerine size uygun yöntemi birlikte seçeriz."
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1490604001847-b712b0c2f967?w=1000&q=80",
+    "imageAlt": "Doğal ışık ve yeşillik — sakin bir köşe"
+  },
+  "expert": {
+    "eyebrow": "Tanışalım",
+    "name": "Klin. Psk. Elif Deniz",
+    "role": "Klinik Psikolog, Merkez Kurucusu",
+    "bio": [
+      "Boğaziçi Üniversitesi Psikoloji bölümünden mezun olduktan sonra İstanbul Bilgi Üniversitesi Klinik Psikoloji yüksek lisansını tamamladım. On yılı aşkın süredir yetişkinler, çiftler ve ergenlerle çalışıyorum.",
+      "Şema Terapi ve EMDR eğitimlerini tamamladım; bilişsel-davranışçı ve psikodinamik yaklaşımları bütüncül bir çerçevede kullanıyorum. Terapinin, kişinin kendi limanını içinde bulması için bir alan olduğuna inanıyorum."
+    ],
+    "specialties": [
+      "Kaygı bozuklukları",
+      "Depresyon",
+      "İlişki sorunları",
+      "Travma sonrası stres",
+      "Yas süreci",
+      "Kimlik & varoluşsal sorular"
+    ],
+    "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=900&q=80",
+    "imageAlt": "Klinik Psikolog Elif Deniz"
+  },
+  "faq": {
+    "eyebrow": "Sık sorulanlar",
+    "title": "İlk adımın küçük soruları",
+    "description": "Aklınızı en çok meşgul eden birkaç konu. Listede yanıtını bulamadığınız bir şey varsa WhatsApp’tan yazabilirsiniz.",
+    "items": [
+      {
+        "q": "Konuştuklarımız gerçekten gizli kalır mı?",
+        "a": "Evet. Türk Psikologlar Derneği etik ilkeleri gereği, seans içerikleri kesinlikle üçüncü kişilerle paylaşılmaz. Yalnızca yasal zorunluluk hâllerinde (yaşamsal tehlike gibi) bu durumda sizi önceden bilgilendiririz."
+      },
+      {
+        "q": "İlk seans nasıl geçer?",
+        "a": "İlk görüşme bir tanışma alanıdır. Sizi neyin bu noktaya getirdiğini, neye ihtiyaç duyduğunuzu konuşur; birlikte çalışıp çalışmayacağımıza siz karar verirsiniz. Acele yok."
+      },
+      {
+        "q": "Seans ücreti nedir?",
+        "a": "Güncel ücret bilgisi için WhatsApp üzerinden bizimle iletişime geçebilirsiniz. Öğrenciler için uygun seanslarımız mevcuttur."
+      },
+      {
+        "q": "Ne sıklıkla görüşeceğiz?",
+        "a": "Genellikle haftada bir seans önerilir; ancak süreç ve ihtiyaca göre bu birlikte belirlenir."
+      },
+      {
+        "q": "Online seans yüz yüze kadar etkili mi?",
+        "a": "Araştırmalar, birçok konuda online terapinin yüz yüze ile benzer etkinlikte olduğunu gösteriyor. Şehir dışı, yurtdışı ya da yoğun günler için iyi bir seçenek."
+      },
+      {
+        "q": "Randevumu iptal edebilir miyim?",
+        "a": "Tabii ki. En az 24 saat önce haber vermeniz yeterlidir; bu süreden sonra iptaller seans ücretine tabi olabilir."
+      }
+    ]
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Hakkımızda",
+      "title": "Bir liman gibi: dingin, korunaklı, yakın.",
+      "subtitle": "Liman Psikoloji, hayatın dalgalı zamanlarında demir atabileceğiniz, kendinizi yeniden duyabileceğiniz küçük bir alan olarak kuruldu.",
+      "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=1200&q=80"
+    },
+    "philosophy": {
+      "eyebrow": "Felsefemiz",
+      "title": "Terapi, kendi limanını bulma sanatıdır.",
+      "paragraphs": [
+        "Bizler için terapi, hayatınıza dışarıdan yön verme girişimi değil; sizin içinizde zaten var olan bilgeliğe yer açma çabasıdır. Yöntem ne olursa olsun, asıl şifa sizinle birlikte kurduğumuz güvenli ilişkide saklıdır.",
+        "Bu yüzden tanıyla değil, hikâyenizle başlarız. Etiketler yerine bağlamı; ‘düzeltmek’ yerine birlikte anlamayı tercih ederiz. Her insanın kendi hızına, kendi sözüne ve kendi sessizliğine alan açıyoruz."
+      ]
+    },
+    "ethics": {
+      "eyebrow": "Etik & gizlilik",
+      "title": "Konuştuklarımız aramızda kalır.",
+      "items": [
+        {
+          "title": "Mutlak gizlilik",
+          "description": "Seans içerikleri hiçbir koşulda üçüncü kişilerle paylaşılmaz. Yalnızca yasal zorunluluklarda — yaşamsal tehlike gibi — bu durum size önceden iletilir."
+        },
+        {
+          "title": "Etik ilkelere bağlılık",
+          "description": "Türk Psikologlar Derneği etik kurallarına ve uluslararası terapi etiğine eksiksiz uyarız."
+        },
+        {
+          "title": "Şeffaf çerçeve",
+          "description": "Süreç, sıklık, ücret ve sınırlar baştan açıkça konuşulur. Sürpriz değil, ortak anlaşma esastır."
+        },
+        {
+          "title": "Süpervizyon",
+          "description": "Çalışmalarımız düzenli süpervizyonla desteklenir — anonimleştirilerek, kalite ve mesleki gelişim için."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "İletişim",
+      "title": "İlk adım bir mesaj kadar yakın.",
+      "subtitle": "Telefonla aramak gözünüzü korkutuyorsa, WhatsApp üzerinden yazmak da olur. Size en kısa sürede dönüş yapıyoruz."
+    },
+    "details": [
+      {
+        "label": "Telefon & WhatsApp",
+        "value": "0555 111 00 11",
+        "hint": "Hafta içi 09:00–20:00 arası ulaşabilirsiniz"
+      },
+      {
+        "label": "E-posta",
+        "value": "merhaba@limanpsikoloji.com",
+        "hint": "Yanıt için en geç 1 iş günü"
+      },
+      {
+        "label": "Adres",
+        "value": "Bağdat Caddesi No:88, Caddebostan / İstanbul",
+        "hint": "Caddebostan metro ve sahile yürüme mesafesinde"
+      },
+      {
+        "label": "Instagram",
+        "value": "@limanpsikoloji",
+        "hint": "Günlük ilham ve mini yazılar"
+      }
+    ],
+    "onlineNote": {
+      "title": "Online seans seçeneği",
+      "description": "Şehir dışında, yurtdışında ya da yoğun günlerde misiniz? Online seanslarımızla terapinizi kesintisiz sürdürebilirsiniz. Güvenli, şifreli bir bağlantı üzerinden görüşürüz."
+    },
+    "ctaTitle": "İlk görüşme için yazın",
+    "ctaSubtitle": "Tanışma seansı için aşağıdaki butondan bize WhatsApp’tan ulaşabilirsiniz.",
+    "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=29.0590%2C40.9620%2C29.0750%2C40.9720&layer=mapnik&marker=40.967%2C29.067"
+  },
+  "footer": {
+    "brand": "Liman Psikoloji",
+    "tagline": "Konuşmak iyileştirir.",
+    "description": "Caddebostan’da bireysel, çift, aile ve ergen terapisi. Yüz yüze ve online seanslar.",
+    "columns": [
+      {
+        "title": "Site",
+        "links": [
+          {
+            "label": "Anasayfa",
+            "href": "/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/hakkimizda"
+          },
+          {
+            "label": "İletişim",
+            "href": "/iletisim"
+          }
+        ]
+      },
+      {
+        "title": "Çalışma alanları",
+        "links": [
+          {
+            "label": "Bireysel terapi",
+            "href": "/#hizmetler"
+          },
+          {
+            "label": "Çift terapisi",
+            "href": "/#hizmetler"
+          },
+          {
+            "label": "Aile terapisi",
+            "href": "/#hizmetler"
+          },
+          {
+            "label": "Online seanslar",
+            "href": "/#hizmetler"
+          }
+        ]
+      },
+      {
+        "title": "İletişim",
+        "links": [
+          {
+            "label": "0555 111 00 11",
+            "href": "tel:+905551110011"
+          },
+          {
+            "label": "merhaba@limanpsikoloji.com",
+            "href": "mailto:merhaba@limanpsikoloji.com"
+          },
+          {
+            "label": "@limanpsikoloji",
+            "href": "https://instagram.com/limanpsikoloji"
+          }
+        ]
+      }
+    ]
+  }
+}
